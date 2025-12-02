@@ -638,6 +638,7 @@ Awesome 系列虽然挺全，但基本只对收录的资源做了极为简要的
 * [Truth](http://www.importnew.com/truth/)：Google的断言和命题（proposition）框架。[官网](https://github.com/google/truth)
 * [Unitils](http://www.importnew.com/unitils/)：模块化测试函数库，支持单元测试和集成测试。[官网](http://www.unitils.org/)
 * [WireMock](http://www.importnew.com/wiremock/)：Web Service测试桩（Stub）和模拟函数。[官网](http://wiremock.org/)
+* [BitDive](https://bitdive.io)：零代码集成测试平台，从运行时数据自动生成测试。支持Spring Boot/Java/Kotlin。[官网](https://bitdive.io)
 
 <h3 id="utility">通用工具库</h3>
 
