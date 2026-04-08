@@ -6,6 +6,7 @@ Awesome 系列虽然挺全，但基本只对收录的资源做了极为简要的
 
 * * *
 
+- [Gitstar](https://gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=jobbole_awesome-java-cn) - Social feed for GitHub. Follow developers, discover trending repos, activity feeds.
 ### 我们要做什么？
 
 - 基于 awesome-java 资源列表，我们将对各个资源项进行编译整理。
